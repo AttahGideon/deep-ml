@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:30:07.494Z",
+  "generated_at": "2026-12-17T09:37:47.999Z",
   "items": {
     "math:27": {
       "kind": "math",
@@ -22,6 +22,19 @@
       "path": "math/0104-training-error-test-error-and-the-bayes-rate",
       "first_solved_at": "2026-12-17T09:30:06.581Z",
       "last_pushed_at": "2026-12-17T09:30:06.581Z"
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-17T09:37:46.931Z",
+      "last_pushed_at": "2026-12-17T09:37:46.931Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
