@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:25:22.757Z",
+  "generated_at": "2026-12-19T19:27:52.558Z",
   "items": {
     "math:27": {
       "kind": "math",
@@ -230,6 +230,19 @@
       "last_pushed_at": "2026-12-19T19:25:21.317Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:13": {
+      "kind": "problem",
+      "id": "13",
+      "title": "Determinant of a 4x4 Matrix using Laplace's Expansion (hard)",
+      "difficulty": "hard",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/13",
+      "path": "problems/0013-determinant-of-a-4x4-matrix-using-laplace-s-expansion-hard",
+      "first_solved_at": "2026-12-19T19:27:51.114Z",
+      "last_pushed_at": "2026-12-19T19:27:51.114Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
